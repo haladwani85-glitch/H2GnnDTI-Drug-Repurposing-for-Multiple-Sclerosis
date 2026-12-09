@@ -1,0 +1,16 @@
+.venv/
+.venv312/
+.venv310/
+venv/
+env/
+.env/
+data/raw/full_database.xml
+data/raw/9606.protein.links.v12.0.txt
+data/processed/protein_graphs.pt
+data/raw/swissprot_db/*
+data/raw/pssms/*.pssm
+data/raw/blast_db/*
+
+
+# 2.1 GB of AlphaFold structures; refetch via Stage 3 of notebooks/Data_Engineering_Pipeline.ipynb
+data/raw/alphafold_pdbs/
